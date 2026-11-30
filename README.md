@@ -55,6 +55,9 @@ SustainRank lets organisations measure, benchmark and improve their ESG (Environ
 **ESG Report Analysis — Benchmarking Chart**
 <img src="./app_images/report-benchmarks.png" alt="Benchmarking Chart" width="800" />
 
+**ESG Report Analysis — AI Insights**
+<img src="./app_images/report-ai-insights.png" alt="AI Insights" width="800" />
+
 </div>
 
 ---
