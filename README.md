@@ -40,8 +40,11 @@ SustainRank lets organisations measure, benchmark and improve their ESG (Environ
 **Full ESG Assessment Wizard**
 <img src="./app_images/assessment-wizard.png" alt="Assessment Wizard" width="800" />
 
-**Performance Dashboard**
-<img src="./app_images/dashboard.png" alt="Performance Dashboard" width="800" />
+**Performance Dashboard — Normal User View**
+<img src="./app_images/user_dashboard.png" alt="Performance Dashboard (User View)" width="800" />
+
+**Performance Dashboard — Admin View**
+<img src="./app_images/admin_dashboard.png" alt="Performance Dashboard (Admin View)" width="800" />
 
 **17 UN SDG Goals Index**
 <img src="./app_images/sdg-goals.png" alt="SDG Goals Index" width="800" />
