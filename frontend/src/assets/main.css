@@ -1,0 +1,7 @@
+/*
+ * This file has been split into per-feature CSS modules.
+ * See src/assets/base.css and the CSS files co-located with each page/component.
+ *
+ * main.jsx now imports assets/base.css directly.
+ * Page-specific CSS is imported in each page's JSX file.
+ */
